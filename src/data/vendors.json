@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Farms TN",
+    "rating": 4.5,
+    "location": "Chennai",
+    "slug": "fresh-farms-tn",
+    "description": "Trusted vendor from Chennai"
+  },
+  {
+    "id": 2,
+    "name": "Tamil Grocers",
+    "rating": 4.3,
+    "location": "Madurai",
+    "slug": "tamil-grocers",
+    "description": "Trusted vendor from Madurai"
+  },
+  {
+    "id": 3,
+    "name": "Madurai Mart",
+    "rating": 4.6,
+    "location": "Madurai",
+    "slug": "madurai-mart",
+    "description": "Trusted vendor from Madurai"
+  },
+  {
+    "id": 4,
+    "name": "Salem Superstore",
+    "rating": 4.4,
+    "location": "Salem",
+    "slug": "salem-superstore",
+    "description": "Trusted vendor from Salem"
+  },
+  {
+    "id": 5,
+    "name": "Trichy Traders",
+    "rating": 4.7,
+    "location": "Trichy",
+    "slug": "trichy-traders",
+    "description": "Trusted vendor from Trichy"
+  },
+  {
+    "id": 6,
+    "name": "Chennai Organics",
+    "rating": 4.8,
+    "location": "Chennai",
+    "slug": "chennai-organics",
+    "description": "Trusted vendor from Chennai"
+  },
+  {
+    "id": 7,
+    "name": "Coimbatore Stores",
+    "rating": 4.2,
+    "location": "Coimbatore",
+    "slug": "coimbatore-stores",
+    "description": "Trusted vendor from Coimbatore"
+  },
+  {
+    "id": 8,
+    "name": "Thanjavur Traders",
+    "rating": 4.5,
+    "location": "Thanjavur",
+    "slug": "thanjavur-traders",
+    "description": "Trusted vendor from Thanjavur"
+  },
+  {
+    "id": 9,
+    "name": "Vellore Vendors",
+    "rating": 4.3,
+    "location": "Vellore",
+    "slug": "vellore-vendors",
+    "description": "Trusted vendor from Vellore"
+  },
+  {
+    "id": 10,
+    "name": "Kanyakumari Kirana",
+    "rating": 4.6,
+    "location": "Kanyakumari",
+    "slug": "kanyakumari-kirana",
+    "description": "Trusted vendor from Kanyakumari"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Vegetables & Fruits",
+    "slug": "vegetables-fruits",
+    "icon": "🥬",
+    "productCount": 30,
+    "description": "Shop vegetables & fruits online"
+  },
+  {
+    "id": 2,
+    "name": "Grocery & Staples",
+    "slug": "grocery-staples",
+    "icon": "🌾",
+    "productCount": 35,
+    "description": "Shop grocery & staples online"
+  },
+  {
+    "id": 3,
+    "name": "Oils & Masalas",
+    "slug": "oils-masalas",
+    "icon": "🌶️",
+    "productCount": 20,
+    "description": "Shop oils & masalas online"
+  },
+  {
+    "id": 4,
+    "name": "Dairy & Bakery",
+    "slug": "dairy-bakery",
+    "icon": "🥛",
+    "productCount": 20,
+    "description": "Shop dairy & bakery online"
+  },
+  {
+    "id": 5,
+    "name": "Snacks & Biscuits",
+    "slug": "snacks-biscuits",
+    "icon": "🍪",
+    "productCount": 20,
+    "description": "Shop snacks & biscuits online"
+  },
+  {
+    "id": 6,
+    "name": "Beverages",
+    "slug": "beverages",
+    "icon": "🥤",
+    "productCount": 15,
+    "description": "Shop beverages online"
+  },
+  {
+    "id": 7,
+    "name": "Household Items",
+    "slug": "household-items",
+    "icon": "🧹",
+    "productCount": 15,
+    "description": "Shop household items online"
+  },
+  {
+    "id": 8,
+    "name": "Personal Care",
+    "slug": "personal-care",
+    "icon": "🧴",
+    "productCount": 15,
+    "description": "Shop personal care online"
+  },
+  {
+    "id": 9,
+    "name": "Baby Products",
+    "slug": "baby-products",
+    "icon": "👶",
+    "productCount": 10,
+    "description": "Shop baby products online"
+  },
+  {
+    "id": 10,
+    "name": "Meat & Frozen",
+    "slug": "meat-frozen",
+    "icon": "🍗",
+    "productCount": 10,
+    "description": "Shop meat & frozen online"
+  },
+  {
+    "id": 11,
+    "name": "Health & Wellness",
+    "slug": "health-wellness",
+    "icon": "💊",
+    "productCount": 10,
+    "description": "Shop health & wellness online"
+  }
+]
